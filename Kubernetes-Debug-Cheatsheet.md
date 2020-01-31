@@ -1,11 +1,25 @@
-## Logging - pod level
+## Targets to view
+
+Pods level
+- Service server (microservice)
+- Ingress controller
+- Cert manager, and its related resources
+
+Resources level
+- Deployment
+
+### Descriptive
+
+`kubectl describe` - will show the events
+
+### Logging - pod level
 
 `kubectl logs --follow -n <name space> <pod name>`
 
-## Watch - resource level
+### Watch - resource level
 
 `kubectl get pods/pod<+pod name> -n <> -w`
 
-## Watch - observing rollout update
+### Watch - observing rollout update
 
 See [the kubernetes doc](https://kubernetes.io/docs/reference/kubectl/cheatsheet/#updating-resources) on this.
