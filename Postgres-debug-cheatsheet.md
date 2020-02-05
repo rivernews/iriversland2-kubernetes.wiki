@@ -17,4 +17,4 @@
 
 ### Trouble Shooting 
 
-- [Unable to drop database because of some auto connections to DB](https://stackoverflow.com/questions/17449420/postgresql-unable-to-drop-database-because-of-some-auto-connections-to-db).
+- [Unable to drop database because of some auto connections to DB](https://stackoverflow.com/a/58562258/9814131).
