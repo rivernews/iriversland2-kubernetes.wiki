@@ -9,8 +9,8 @@
 - Switch to connecting another database
 `\c <db_name>`
 
-- List all tables?
-`\t`
+- List all tables
+`\dt`
 
 - Create / delete database
 `DROP DATABASE <db_name>;` don't forget the comma at the end, `CREAT DATABASE <db_name>;`.
