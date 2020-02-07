@@ -15,6 +15,15 @@
 - Create / delete database
 `DROP DATABASE <db_name>;` don't forget the comma at the end, `CREAT DATABASE <db_name>;`.
 
+- Loading data into Django application
+
+    1. Backup the data in existing DB, if you haven't done so: `manage.py dumpdata > out.json`
+    1. Change DB config, switch to new one
+    1. Run Django `./manage.py migrate`
+    1. Trim django management data table `echo "delete from auth_permission; delete from django_content_type;" | python manage.py dbshell`
+    1. Now load the json backup file `manage.py loaddata out.json`
+    1. Enjoy!
+
 ### Trouble Shooting 
 
 - [Unable to drop database because of some auto connections to DB](https://stackoverflow.com/a/58562258/9814131).
