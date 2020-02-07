@@ -23,3 +23,4 @@ Resources level
 ## Reference
 
 - Debugging for ingress resource. [Here is our legacy script](https://github.com/rivernews/iriversland2-kubernetes/blob/a3f18e63b5ccac00f4500c35bd978e1c8f8037e5/misc-script/cert_resources_reset_interactive.sh) that we used to debug ingress and certificate.
+- [Debug and troubleshooting TLS](https://github.com/rivernews/iriversland2-kubernetes/blob/master/docs/progress_tls_cert.md)
