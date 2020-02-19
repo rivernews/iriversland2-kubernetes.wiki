@@ -4,3 +4,4 @@ Spin up redis cli `redis-cli`.
 - Select db: `SELECT <db num>`
 - List keys `KEYS <regex>`
 - Show value `MGET "<key>" "<key2>" ...`, e.g. `mget "bull:cronjobs:completed"`.
+- Clean all keys in current db `FLUSHDB`, or clean all db `FLUSHALL`
