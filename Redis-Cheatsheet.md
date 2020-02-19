@@ -1,0 +1,6 @@
+Spin up redis cli `redis-cli`.
+
+- Check overall usage across each db number: `INFO keyspace`
+- Select db: `select <db num>`
+- List keys `KEYS <regex>`
+- Show value `MGET "<key>" "<key2>" ...`, e.g. `mget "bull:cronjobs:completed"`.
