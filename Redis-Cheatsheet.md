@@ -5,3 +5,4 @@ Spin up redis cli `redis-cli`.
 - List keys `KEYS <regex>`
 - Show value `MGET "<key>" "<key2>" ...`, e.g. `mget "bull:cronjobs:completed"`.
 - Clean all keys in current db `FLUSHDB`, or clean all db `FLUSHALL`
+- PubSub - list all current available channel: `PUBSUB CHANNELS`.
