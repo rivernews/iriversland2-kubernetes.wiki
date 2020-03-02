@@ -6,3 +6,4 @@ Spin up redis cli `redis-cli`.
 - Show value `MGET "<key>" "<key2>" ...`, e.g. `mget "bull:cronjobs:completed"`.
 - Clean all keys in current db `FLUSHDB`, or clean all db `FLUSHALL`
 - PubSub - list all current available channel: `PUBSUB CHANNELS`.
+- List all client `CLIENT LIST`. Kill client: `CLIENT KILL ADDR host:port`, or `CLIENT KILL ID idOfClient`.
