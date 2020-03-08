@@ -23,6 +23,7 @@
     1. Trim django management data table `echo "delete from auth_permission; delete from django_content_type;" | python manage.py dbshell`
     1. Now load the json backup file `manage.py loaddata out.json`
     1. Enjoy!
+    1. You can also run commands above in one line: `./manage.py migrate && echo "delete from auth_permission; delete from django_content_type;" | python manage.py dbshell && ./manage.py loaddata <json_path>`
 
 ### Trouble Shooting 
 
