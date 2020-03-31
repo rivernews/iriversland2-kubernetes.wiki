@@ -1,3 +1,10 @@
+## Connection
+
+- Use redis CLI: `redis-cli -h host-name-or-ip -p port-num`
+- If you don't have redis-cli, like in nginx container, you can instead use `$ (printf "PING\r\n";) | nc localhost 6379` ([SO](https://stackoverflow.com/a/33246275/9814131))
+
+## Commands
+
 Spin up redis cli `redis-cli`.
 
 - Check overall usage across each db number: `INFO keyspace`
