@@ -25,6 +25,8 @@
     1. Enjoy!
     1. You can also run commands above in one line: `./manage.py migrate && echo "delete from auth_permission; delete from django_content_type;" | python manage.py dbshell && ./manage.py loaddata <json_path>`
 
+- Quit: `\q`
+
 ### Spinning up a postgres using docker
 
 ```sh
