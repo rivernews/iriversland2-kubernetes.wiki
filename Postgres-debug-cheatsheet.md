@@ -25,6 +25,19 @@
     1. Enjoy!
     1. You can also run commands above in one line: `./manage.py migrate && echo "delete from auth_permission; delete from django_content_type;" | python manage.py dbshell && ./manage.py loaddata <json_path>`
 
+### Spinning up a postgres using docker
+
+```sh
+docker run -d \
+    --name my-postgres \
+    -e POSTGRES_DB=prod_09152020 \
+    -e POSTGRES_USER=postgres \
+    -e POSTGRES_PASSWORD=postgres \
+    -e PGDATA=/var/lib/postgresql/data/pgdata \
+    -v $(pwd)/postgres_data:/var/lib/postgresql/data \
+    postgres:9.5
+```
+
 ### Trouble Shooting 
 
 - [Unable to drop database because of some auto connections to DB](https://stackoverflow.com/a/58562258/9814131).
