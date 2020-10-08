@@ -33,13 +33,16 @@ docker run -d \
 
 ### Loading data into Django application
 
+#### TL;DR
+Run all at once: `./manage.py migrate && echo "delete from auth_permission; delete from django_content_type;" | python manage.py dbshell && ./manage.py loaddata <json_path>`
+
+
 1. Backup the data in existing DB, if you haven't done so: `manage.py dumpdata > out.json`
 1. Change DB config, switch to new one
 1. Run Django `./manage.py migrate`
 1. Trim django management data table `echo "delete from auth_permission; delete from django_content_type;" | python manage.py dbshell`
 1. Now load the json backup file `manage.py loaddata out.json`
 1. Enjoy!
-1. You can also run commands above in one line: `./manage.py migrate && echo "delete from auth_permission; delete from django_content_type;" | python manage.py dbshell && ./manage.py loaddata <json_path>`
 
 ### Trouble Shooting 
 
