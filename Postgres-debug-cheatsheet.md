@@ -36,6 +36,7 @@ docker run -d \
 #### TL;DR
 Run all at once: `./manage.py migrate && echo "delete from auth_permission; delete from django_content_type;" | python manage.py dbshell && ./manage.py loaddata <json_path>`
 
+#### Steps
 
 1. Backup the data in existing DB, if you haven't done so: `manage.py dumpdata > out.json`
 1. Change DB config, switch to new one
