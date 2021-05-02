@@ -4,7 +4,7 @@ Create a on-the-fly pod that will clean up itself:
 
 ```sh
 kubectl run -i --tty --rm debug --image=codercom/code-server:latest --restart=Never \
-    --env="PASSWORD=123" --port=8080 -- /home/coder
+    --env="PASSWORD=123" --env="DOCKER_USER:root" --port=8080 -- /home/coder
 ```
 
 Then, port forward:
