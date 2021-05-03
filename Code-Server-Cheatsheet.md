@@ -27,10 +27,10 @@ As long as cert-manager works, and you make the server expose to the right port 
   - OK!
   - Future: need to think about bumping up and fix deprecated feature.
 
-- [ ] Consider write a script to auto recover data from s3 for iriversland2-api and appl-tracky-api
-  - [ ] Setup droplet size and use 2CPU/4G
-  - Remove Postgres auto create table
-  - Iriversland-api/Apply-tracky-api: create table if not exist, then auto recover from s3 here
+- [x] Consider write a script to auto recover data from s3 for iriversland2-api and appl-tracky-api
+  - [x] Setup droplet size and use 2CPU/4G
+  - 🔥 Remove Postgres auto create table
+  - 🔥 Iriversland-api/Apply-tracky-api: create table if not exist, then auto recover from s3 here
 
 - [ ] Make git workable, so we can git commit / push in code-server
 
