@@ -17,20 +17,21 @@ We can now access it in browser at http://localhost:8080!
 
 ## Expose Code Server to outside world
 
-- Ideally code server can be a long-running deployment, and expose a hostname that can be accessed anywhere.
-- This would probably require a terraform apply
-- Our local env is M1 which does not allow us to run terraform apply because too many terraform provider vendors haven't support M1.
-- We may leverage the on-the-fly vscode to do the terraform apply.
+## What do to
 
-See how we can do so
-- Get our k8s terraform source code: git clone
-- Dump credential files in: just a few of them, should be easy
-- Init terraform.
-  - Will probably need to install terraform.
-- Terraform plan, resolve any error
-- Secret-management repo: run apply, should be able to run this on M1.
-- Terraform apply
-- Try out accessing code-server on browser!
+- [ ] Make code-server use TLS
+  - Switch to < 1.20 k8s
+  - Test / debug https ... still issue?
+
+- [ ] Make git workable, so we can git commit / push in code-server
+
+- [ ] Consider write a script to auto recover data from s3 for iriversland2-api and appl-tracky-api
+  - Remove Postgres auto create table
+  - Iriversland-api/Apply-tracky-api: create table if not exist, then auto recover from s3 here
+
+- [ ] Deploy & recover iriversland2-api and appl-tracks-api deployment
+
+- [ ] Enjoy - start working on side projects! 
 
 ## Reference
 
