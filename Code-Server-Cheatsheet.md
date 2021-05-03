@@ -17,19 +17,26 @@ We can now access it in browser at http://localhost:8080!
 
 ## Expose Code Server to outside world
 
+Works out of the box with our micro service tf module!
+As long as cert-manager works, and you make the server expose to the right port - which we did both - then it's no difference from iriversland-api & apply-tracky-api.
+
 ## What do to
 
-- [ ] Make code-server use TLS
+- [x] Make code-server use TLS
   - Switch to < 1.20 k8s
-  - Test / debug https ... still issue?
-
-- [ ] Make git workable, so we can git commit / push in code-server
+  - OK!
+  - Future: need to think about bumping up and fix deprecated feature.
 
 - [ ] Consider write a script to auto recover data from s3 for iriversland2-api and appl-tracky-api
+  - [ ] Setup droplet size and use 2CPU/4G
   - Remove Postgres auto create table
   - Iriversland-api/Apply-tracky-api: create table if not exist, then auto recover from s3 here
 
+- [ ] Make git workable, so we can git commit / push in code-server
+
 - [ ] Deploy & recover iriversland2-api and appl-tracks-api deployment
+
+- [ ] Enhancement - we're using 4CPU 8G, probably don't need it. Can downgrade?
 
 - [ ] Enjoy - start working on side projects! 
 
